@@ -1,1 +1,0 @@
-# Kelompok-13-Artificial-Intelligence
